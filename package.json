@@ -1,8 +1,13 @@
 {
   "name": "painscout",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
-  "bin": { "painscout": "painscout.mjs" },
+  "bin": {
+    "painscout": "painscout.mjs"
+  },
   "license": "Apache-2.0",
-  "description": "Pull what users complain about for a software product from Hacker News and GitHub issues, every item with its source link."
+  "description": "Pull what users complain about for a software product from Hacker News and GitHub issues, every item with its source link.",
+  "scripts": {
+    "test": "node --test tests/painscout.test.mjs"
+  }
 }
